@@ -1,0 +1,233 @@
+/* ===================================
+   Eagle Rise Apparel
+   Premium Black & Gold Theme
+=================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid gold;
+}
+
+.logo {
+    width: 150px;
+    max-width: 100%;
+}
+
+/* Navigation */
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: gold;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.banner {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: gold;
+    margin-top: 20px;
+}
+
+.hero h2 {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    color: #ddd;
+    font-size: 18px;
+}
+
+/* Buttons */
+
+.btn,
+button {
+    display: inline-block;
+    background: gold;
+    color: black;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover,
+button:hover {
+    background: #FFD700;
+    transform: scale(1.05);
+}
+
+/* Featured Products */
+
+.featured {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.featured h2 {
+    color: gold;
+    margin-bottom: 30px;
+}
+
+/* Products */
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    color: black;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(255,215,0,0.2);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product h3 {
+    margin-top: 15px;
+    color: #111;
+}
+
+.product p {
+    margin: 10px 0;
+}
+
+/* Shopping Cart */
+
+.cart {
+    text-align: center;
+    margin: 30px;
+    font-size: 20px;
+}
+
+/* Forms */
+
+form {
+    background: white;
+    color: black;
+    width: 90%;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* Footer */
+
+footer {
+    background: #111;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    border-top: 2px solid gold;
+}
+
+footer p {
+    color: #bbb;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product {
+        width: 90%;
+    }
+
+    .logo {
+        width: 120px;
+    }
+
+    .btn,
+    button {
+        width: 100%;
+    }
+}
